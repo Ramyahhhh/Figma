@@ -253,8 +253,8 @@ Figma
 
 
 ## OUTPUT:
+![alt text](Screenshot_19-12-2026_04355_.jpeg)
 
-![alt text](../Screenshot_19-12-2026_04355_.jpeg)
 
 
 ## RESULT:
